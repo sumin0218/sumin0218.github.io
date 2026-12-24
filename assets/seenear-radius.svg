@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="SEENEAR 두 거점의 반경 검색 예시">
+<title>SEENEAR 두 거점의 반경 검색 예시</title><style>text{font-family:Pretendard,"Malgun Gothic",Arial,sans-serif;fill:#eff3fa}.en{font-family:Arial,sans-serif}</style><defs><marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#95a4b8" d="M0 0L7 3.5 0 7Z"/></marker></defs><path fill="#10151d" d="M0 0H800V560H0Z"/>
+<text x="38" y="58" text-anchor="start" style="fill:#edf2f8;font-size:33px;font-weight:700">SEENEAR</text>
+<text x="760" y="56" text-anchor="end" style="fill:#b8c5d6;font-size:23px;font-weight:500">반경 15km 검색 예시</text>
+<circle cx="286" cy="275" r="165" fill="#77b7ff" fill-opacity=".12" stroke="#77b7ff" stroke-width="2"/>
+<text x="286" y="290" text-anchor="middle" style="fill:#77b7ff;font-size:24px;font-weight:650">집</text>
+<circle cx="514" cy="275" r="165" fill="#74deb3" fill-opacity=".12" stroke="#74deb3" stroke-width="2"/>
+<text x="514" y="290" text-anchor="middle" style="fill:#74deb3;font-size:24px;font-weight:650">복지관</text>
+<circle cx="207" cy="210" r="23" fill="#f7fafc"/>
+<text x="207" y="219" text-anchor="middle" style="fill:#172234;font-size:25px;font-weight:700">A</text>
+<circle cx="400" cy="238" r="23" fill="#f7fafc"/>
+<text x="400" y="247" text-anchor="middle" style="fill:#172234;font-size:25px;font-weight:700">B</text>
+<circle cx="598" cy="325" r="23" fill="#f7fafc"/>
+<text x="598" y="334" text-anchor="middle" style="fill:#172234;font-size:25px;font-weight:700">C</text>
+<text x="400" y="499" text-anchor="middle" style="fill:#edf2f8;font-size:23px;font-weight:550">집과 복지관에서 모두 가까운 공고 B는 한 번만 표시합니다.</text>
+</svg>

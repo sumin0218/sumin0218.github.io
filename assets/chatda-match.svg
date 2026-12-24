@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 548" width="800" height="548" role="img" aria-label="찾다 습득물 검색과 순위 계산">
+<title>찾다 습득물 검색과 순위 계산</title><style>text{font-family:Pretendard,"Malgun Gothic",Arial,sans-serif;fill:#eff3fa}.en{font-family:Arial,sans-serif}</style><defs><marker id="end" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#95a4b8" d="M0 0L7 3.5 0 7Z"/></marker></defs><path fill="#10151d" d="M0 0H800V548H0Z"/>
+<text x="40" y="60" text-anchor="start" style="fill:#edf2f8;font-size:36px;font-weight:700">찾다</text>
+<text x="760" y="57" text-anchor="end" style="fill:#b8c5d6;font-size:23px;font-weight:500">습득물 검색 과정</text>
+<rect x="40" y="110" width="280" height="94" rx="12" fill="#1b2430" stroke="#38465a" stroke-width="1.5"/>
+<text x="180" y="150" text-anchor="middle" style="fill:#edf2f8;font-size:25px;font-weight:650">분실물 등록</text>
+<text x="180" y="183" text-anchor="middle" style="fill:#b8c5d6;font-size:21px;font-weight:500">사진 · 특징 · 날짜</text>
+<path fill="none" stroke="#95a4b8" stroke-width="2.5" d="M320 157H389" marker-end="url(#end)"/>
+<rect x="396" y="110" width="364" height="94" rx="12" fill="#1b2430" stroke="#38465a" stroke-width="1.5"/>
+<text x="578" y="150" text-anchor="middle" style="fill:#edf2f8;font-size:25px;font-weight:650">사진이 유사한 후보</text>
+<text x="578" y="183" text-anchor="middle" style="fill:#77b7ff;font-size:21px;font-weight:500">pgvector  /  최대 50개</text>
+<text x="40" y="276" text-anchor="start" style="fill:#edf2f8;font-size:26px;font-weight:650">후보별 점수 계산</text>
+<rect x="40" y="309" width="500" height="48" rx="4" fill="#77b7ff" stroke="#77b7ff" stroke-width="1.5"/>
+<rect x="544" y="309" width="140" height="48" rx="4" fill="#72d3b9" stroke="#72d3b9" stroke-width="1.5"/>
+<rect x="688" y="309" width="72" height="48" rx="4" fill="#ffc375" stroke="#ffc375" stroke-width="1.5"/>
+<text x="40" y="402" text-anchor="start" style="fill:#b8c5d6;font-size:22px;font-weight:500">이미지 유사도</text>
+<text x="40" y="455" text-anchor="start" style="fill:#77b7ff;font-size:38px;font-weight:700">70%</text>
+<text x="295" y="402" text-anchor="start" style="fill:#b8c5d6;font-size:22px;font-weight:500">물품 특징</text>
+<text x="295" y="455" text-anchor="start" style="fill:#72d3b9;font-size:38px;font-weight:700">20%</text>
+<text x="550" y="402" text-anchor="start" style="fill:#b8c5d6;font-size:22px;font-weight:500">날짜</text>
+<text x="550" y="455" text-anchor="start" style="fill:#ffc375;font-size:38px;font-weight:700">10%</text>
+<text x="40" y="512" text-anchor="start" style="fill:#b8c5d6;font-size:23px;font-weight:500">세 점수를 합산해 비슷한 습득물부터 보여줍니다.</text>
+</svg>
