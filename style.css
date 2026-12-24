@@ -56,3 +56,24 @@ dl div{grid-template-columns:1fr;gap:0;padding:7px 0}.ents li{gap:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.hero{background:none}nav,.skip{display:none}}
+
+.rap-gallery{margin:0;min-width:0;order:-1}
+.rap-main{display:block;position:relative;cursor:zoom-in}
+.rap-gallery img{width:100%}
+.rap-main span{position:absolute;right:10px;bottom:10px;background:#121212df;color:#fff;padding:3px 10px;font-size:13px;border-radius:6px}
+.rap-gallery figcaption{margin:8px 0;color:var(--body);font-size:14px;font-variant-numeric:tabular-nums}
+.rap-thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:3px}
+.rap-thumbs a,.rap-thumbs img{border-radius:6px}
+.rap-thumbs a[aria-current=true]{outline:2px solid var(--hot);outline-offset:2px}
+.rap-thumbs a:hover{opacity:.85}
+.rap-thumbs a:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+.rap-gallery dialog{width:min(1100px,94vw);max-width:none;max-height:95dvh;background:var(--bg);color:var(--ink);padding:0;border:1px solid var(--line);border-radius:12px}
+.rap-gallery dialog::backdrop{background:#080706df}
+.rap-gallery dialog img{max-height:calc(95dvh - 68px);object-fit:contain;border:0;border-radius:0}
+.rap-controls{display:flex;align-items:center;gap:6px;padding:7px;font-size:14px}
+.rap-controls span{flex:1;text-align:center}
+.rap-controls button{color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;min-height:44px;min-width:44px;font:inherit;cursor:pointer}
+.rap-controls button:hover{color:var(--hot)}
+.rap-controls button[data-step]{font-size:21px}
+html:has(.rap-gallery dialog[open]){overflow:hidden}
+@media(max-width:760px){.rap-gallery{order:0}.rap-thumbs{gap:8px}.rap-controls{font-size:13px}}
